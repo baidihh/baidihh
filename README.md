@@ -1,18 +1,31 @@
 # Hao Wang
 
-AI Product Manager focused on B2B sales AI, multimodal agents, and evaluation.
-I turn ambiguous workflows into shipped products, and sometimes build the prototype myself.
+I'm an AI product manager working on B2B sales tools, multimodal agents, and AI evaluation. I also build things you can play with, from a penguin in a headphone case to a badminton game you control with your phone.
 
-## Selected work
+## Selected projects
 
-- **market-research-eval** — Desensitized evaluation demo for OCR-based product matching: datasets, metrics, evidence chains, and rollout decisions.
-- **skill-eval-tool** — Evaluation workspace for AI skills: fixed versions, evidence, human review, and regression comparison.
-- **jydraft** — Agent-ready CLI that turns a folder of footage into an editable Jianying draft and MP4.
+### [Market Research Evaluation](https://github.com/baidihh/market-research-eval)
 
-## Builds outside work
+**Accuracy went up. Should we roll out the new version?** In this demo, a new rule fixes eight product matches from retail screenshots but gets four previously correct matches wrong. I show how to trace those errors and decide what to test in a limited rollout. All data is synthetic. [See the version comparison](https://github.com/baidihh/market-research-eval/blob/main/preview/compare.png)
 
-- **badminton3d** — Motion-controlled 3D badminton with a phone as the racket.
-- **openmumu** — Local MuMu Player management and automation CLI.
-- **Soundcore** — Community app for the Anker soundcore recorder; contributor.
+### [Penguin Harbor · 企鹅港湾](https://github.com/baidihh/penguin-harbor) · [Try the web demo ↗](https://37lhm32ajjt6xnawqoz.traesite.cn/)
 
-Currently exploring AI evaluation, agent workflows, and playful human-computer interaction.
+A desktop penguin lives in your headphone case. Chat with it, request a song, and see its daily activities alongside your messages on a shared timeline.
+
+### [Courtside · 体感羽毛球](https://github.com/baidihh/badminton3d)
+
+Scan a QR code, swing your phone like a racket, and play 3D badminton against the computer or a friend in split screen.
+
+### [OpenMuMu](https://github.com/baidihh/openmumu)
+
+A command-line tool for managing multiple MuMu Android emulators on macOS. Start instances, install apps, and automate taps and screenshots.
+
+## Research & writing
+
+**[TRAE Bao Harness · What should a personal agent do?](https://github.com/baidihh/trae-bao-harness)**  
+I studied how TRAE Bao runs tasks, rebuilt a small part of its execution loop in Python, and wrote about how I'd design a personal agent. [Read the technical notes](https://github.com/baidihh/trae-bao-harness/blob/main/docs/REVERSE_ENGINEERING.md)
+
+## Open source contributions
+
+- **[Soundcore](https://github.com/tacshi/Soundcore) · Code contribution** — I added support for preserving double-tap highlights when downloading recordings over Bluetooth, so listeners can jump back to marked moments in the local player. [Merged PR #17](https://github.com/tacshi/Soundcore/pull/17)
+- **[Multica](https://github.com/multica-ai/multica) · Feature request** — I proposed discovering skills in the shared `~/.agents/skills` directory so users could reuse them across agents. [My proposal #4216](https://github.com/multica-ai/multica/issues/4216) · [Community implementation #4244](https://github.com/multica-ai/multica/pull/4244)
