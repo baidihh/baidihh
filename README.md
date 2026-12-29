@@ -22,8 +22,11 @@ A command-line tool for managing multiple MuMu Android emulators on macOS. Start
 
 ## Research & writing
 
-**[TRAE Bao Harness · What should a personal agent do?](https://github.com/baidihh/trae-bao-harness)**  
-I studied how TRAE Bao runs tasks, rebuilt a small part of its execution loop in Python, and wrote about how I'd design a personal agent. [Read the technical notes](https://github.com/baidihh/trae-bao-harness/blob/main/docs/REVERSE_ENGINEERING.md)
+**[TRAE 宝：把 Agent 变成助理](https://hellohao.cv/trae-bao/)**
+
+How can one assistant coordinate several agent sessions without making you manage each one? I traced how TRAE Bao delegates tasks and shares context, then rebuilt part of its execution loop in Python.
+
+[在线图解 · Illustrated guide (中文)](https://hellohao.cv/trae-bao/) · [Technical notes](https://github.com/baidihh/trae-bao-harness/blob/main/docs/REVERSE_ENGINEERING.md) · [Source & prototype](https://github.com/baidihh/trae-bao-harness)
 
 ## Open source contributions
 
